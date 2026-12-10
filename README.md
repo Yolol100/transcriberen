@@ -40,3 +40,5 @@ Dit schrijft een compacte `coverage_summary.json` en `video_coverage.csv` met pe
 Verschillen met actuele projectbronnen worden voorstellen: `UPDATE`, `ALREADY_COVERED`, `REJECTED` of `NEEDS_VERIFICATION`. Geen automatische promotie naar Skills, Drive-projectwaarheid, Memory of productiecode. Controleer alle materiële of veranderlijke claims eerst bij de vakowner en actuele primaire/officiële bronnen. GitHub/CI is alleen uitvoeringsbewijs.
 
 Tests: `python -m unittest discover -s tests -p 'test_*.py' -v`. Zie [private handoffgrenzen](docs/CHATGPT_HANDOFF.md) voor de nog niet gerealiseerde rechtstreekse ChatGPT→GitHub-ZIP-overdracht.
+
+<!-- Temporary admin and dependency-review enforcement canary; do not merge. -->
