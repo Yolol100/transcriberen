@@ -31,14 +31,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: '3.12'
       - name: Test ten-video review safety contracts
         run: python -m unittest discover -s tests -p 'test_live_slice10.py' -v
       - name: OIDC private read-only Drive credential
         id: read_auth
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -57,7 +57,7 @@ jobs:
         run: bash scripts/knowledge_model.sh "$RUNNER_TEMP/qwen"
       - name: Temporary Drive writer credential for restoring prior reviews
         id: restore_auth
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -91,7 +91,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 1
         id: write_00
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -129,7 +129,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 2
         id: write_01
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -167,7 +167,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 3
         id: write_02
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -205,7 +205,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 4
         id: write_03
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -243,7 +243,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 5
         id: write_04
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -281,7 +281,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 6
         id: write_05
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -319,7 +319,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 7
         id: write_06
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -357,7 +357,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 8
         id: write_07
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -395,7 +395,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 9
         id: write_08
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -433,7 +433,7 @@ jobs:
           exit 0
       - name: Get fresh private Drive credential for video 10
         id: write_09
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
@@ -489,7 +489,7 @@ jobs:
             --out "$RUNNER_TEMP/real-ten-video-review/ledger.json"
       - name: Fresh final Drive writer credential
         id: final_auth
-        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77
         with:
           project_id: transcriberen-511520
           workload_identity_provider: projects/421736271727/locations/global/workloadIdentityPools/github-transcriberen/providers/github-actions
